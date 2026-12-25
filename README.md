@@ -1,5 +1,7 @@
 # A non-geodesic edge that survives in the loop-erased ant process
 
+Zenodo: [doi:10.5281/zenodo.24125361](https://doi.org/10.5281/zenodo.24125361) (all versions).
+
 Paper: `loop_erased_ants.pdf` (source `loop_erased_ants.tex`, with the notation appendix in `notation.tex`).
 
 In the loop-erased ant process of Kious, Mailler and Schapira (Finding geodesics on graphs using reinforcement
