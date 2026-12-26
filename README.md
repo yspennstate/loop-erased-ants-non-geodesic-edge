@@ -2,7 +2,7 @@
 
 Zenodo: [doi:10.5281/zenodo.24125361](https://doi.org/10.5281/zenodo.24125361) (all versions).
 
-Paper: `loop_erased_ants.pdf` (source `loop_erased_ants.tex`, with the notation appendix in `notation.tex`).
+Paper: [`loop_erased_ants.pdf`](loop_erased_ants.pdf) (source `loop_erased_ants.tex`, with the notation appendix in `notation.tex`).
 
 In the loop-erased ant process of Kious, Mailler and Schapira (Finding geodesics on graphs using reinforcement
 learning, Ann. Appl. Probab. 32 (2022), arXiv:2010.04820), ants walk one after another from a nest N to a food source
